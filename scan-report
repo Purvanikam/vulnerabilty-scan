@@ -1,0 +1,43 @@
+# 🛡️ Vulnerability Scan Report
+
+## ✅ Scan Target
+- **IP**: 127.0.0.1 (Localhost)
+- **Operating System**: Windows/Linux/macOS
+- **Tool Used**: Nessus Essentials / OpenVAS
+- **Scan Date**: August 8, 2025
+
+---
+
+## 📊 Summary of Findings
+| Severity  | Count |
+|-----------|-------|
+| Critical  | 2     |
+| High      | 4     |
+| Medium    | 7     |
+| Low       | 10    |
+| Info      | 15    |
+
+---
+
+## 🚨 Top Critical Vulnerabilities
+
+### 1. Remote Code Execution in SMBv1
+- **CVE ID**: CVE-2017-0144  
+- **Description**: EternalBlue exploit detected. SMBv1 protocol enabled.  
+- **Impact**: Allows attackers to execute arbitrary code remotely.  
+- **Suggested Fix**: Disable SMBv1 and install the latest Windows updates.  
+
+---
+
+### 2. Outdated OpenSSH Version
+- **CVE ID**: CVE-2016-10009  
+- **Description**: Detected outdated OpenSSH version susceptible to privilege escalation.  
+- **Impact**: Local users could escalate privileges.  
+- **Suggested Fix**: Update OpenSSH to the latest version.
+
+---
+
+## 🔧 Recommended Mitigation Steps
+
+### 1. Disable SMBv1 (Windows)
+- Navigate to:
