@@ -1,0 +1,12 @@
+# 🔧 Mitigation Steps for Critical Vulnerabilities
+
+## 1. Disable SMBv1 on Windows
+- Go to Control Panel > Programs > Turn Windows features on or off.
+- Uncheck “SMB 1.0/CIFS File Sharing Support”.
+- Restart your PC.
+
+## 2. Update OpenSSH
+- Linux:
+  ```bash
+  sudo apt update
+  sudo apt install openssh-server
