@@ -1,0 +1,7 @@
+# 🔚 Conclusion
+
+This vulnerability assessment gave insights into real-world threats on my local system. The critical issues detected, such as SMBv1 and outdated OpenSSH, demonstrate the importance of regular scans and system updates.
+
+Mitigation steps have been documented, and future scans will be used to verify patch success.
+
+-- Purva Nikam
