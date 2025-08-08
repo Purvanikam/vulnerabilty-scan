@@ -1,25 +1,24 @@
 # vulnerabilty-scan
-# 🔍 Basic Vulnerability Scan Report
+# Basic Vulnerability Scan Report
 
-## 🎯 Objective
+## Objective
 This repository documents the results of a basic vulnerability scan performed on a local PC using **OpenVAS Community Edition** / **Nessus Essentials**. The goal is to gain hands-on experience in identifying and understanding system vulnerabilities.
 
-## 🛠️ Tools Used
+## Tools Used
 - [OpenVAS Community Edition](https://www.greenbone.net/en/community-edition/)
 - [Nessus Essentials](https://www.tenable.com/products/nessus/nessus-essentials)
 
-## 📌 Deliverables
+## Deliverables
 - Full scan report
 - Critical vulnerabilities identified
 - Screenshots of results
 - Suggested mitigation steps
 
-## 📁 Structure
+## Structure
 - `SCAN-REPORT.md` – Overview of scan and critical issues
-- `screenshots/` – Evidence from scanning tools
 - `fixes/mitigation-steps.md` – Fixes and recommendations
 
-## 📅 Date of Scan
+##Date of Scan
 August 8, 2025
 
 ---
